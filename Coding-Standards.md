@@ -9,11 +9,11 @@ These are the coding standards we will use for developing the game.
 5. Functions ***must*** be written below the start and update methods.
 
 ### Planned Mechanics (will be updated)
-*Basic Flight Mechanics (i.e. physics, controls etc.)
-*Weapons systems (gun, missiles, chaff, bombs etc.)
-*Mission selection and sandbox mode
-*Plane selection menu (for sandbox and testing)
-*Three mission types (one per plane, may be subject to change)
-*Damage and destruction systems
-*Menus
+* Basic Flight Mechanics (i.e. physics, controls etc.)
+* Weapons systems (gun, missiles, chaff, bombs etc.)
+* Mission selection and sandbox mode
+* Plane selection menu (for sandbox and testing)
+* Three mission types (one per plane, may be subject to change)
+* Damage and destruction systems
+* Menus
 *Visual effects
