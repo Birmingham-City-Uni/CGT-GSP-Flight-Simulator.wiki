@@ -1,15 +1,19 @@
 ## Introduction 
 These are the coding standards we will use for developing the game. 
 
-# Header 1
-## Header 2
-### Header 3
-#### Header 4
-##### Header 5
-*Bold Text*
-**Italic Text**
-```public int code = 1```
-* Bullet Point 1
-* Bullet Point 2
-1. Number List 1
-2. Number List 2
+### Coding Standards and File Formatting
+1. Use *Camel Case* for variables (e.g. thrustValue)
+2. Use *Pascal Case* for file names (e.g. sMyFile)
+3. You ***must*** make comments at the start of functions, but not every single line. Overall description only, extra description on critical lines.
+4. Sound will have their own scripts.
+5. Functions ***must*** be written below the start and update methods.
+
+### Planned Mechanics (will be updated)
+*Basic Flight Mechanics (i.e. physics, controls etc.)
+*Weapons systems (gun, missiles, chaff, bombs etc.)
+*Mission selection and sandbox mode
+*Plane selection menu (for sandbox and testing)
+*Three mission types (one per plane, may be subject to change)
+*Damage and destruction systems
+*Menus
+*Visual effects
