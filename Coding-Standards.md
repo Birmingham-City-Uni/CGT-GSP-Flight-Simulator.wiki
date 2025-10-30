@@ -18,7 +18,7 @@ These are the coding standards we will use for developing the game.
 * Menus
 * Visual effects
 
-### Notes
+### Other Notes
 A poll will be conducted in the Discord to decide who does what.
 Please make suggestions for mechanics in the appropriate Discord channel.
 If any concerns arise, please contact your project lead or your branch lead.
