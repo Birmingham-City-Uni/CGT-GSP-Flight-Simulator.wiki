@@ -16,4 +16,9 @@ These are the coding standards we will use for developing the game.
 * Three mission types (one per plane, may be subject to change)
 * Damage and destruction systems
 * Menus
-*Visual effects
+* Visual effects
+
+### Notes
+A poll will be conducted in the Discord to decide who does what.
+Please make suggestions for mechanics in the appropriate Discord channel.
+If any concerns arise, please contact your project lead or your branch lead.
