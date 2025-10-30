@@ -2,8 +2,8 @@
 These are the coding standards we will use for developing the game. 
 
 ### Coding Standards and File Formatting
-1. Use *Camel Case* for variables (e.g. thrustValue)
-2. Use *Pascal Case* for file names (e.g. sMyFile)
+1. Use **Camel Case** for variables (e.g. thrustValue)
+2. Use **Pascal Case** for file names (e.g. sMyFile)
 3. You ***must*** make comments at the start of functions, but not every single line. Overall description only, extra description on critical lines.
 4. Sound will have their own scripts.
 5. Functions ***must*** be written below the start and update methods.
