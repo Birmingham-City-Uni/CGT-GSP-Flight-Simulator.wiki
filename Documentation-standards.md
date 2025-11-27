@@ -2,8 +2,8 @@
 
 ## Script Description - Brief Overview
 
-### 1. script1.cs
-Description of the purpose of the script, what it is and what it does. Include important information about variables (brief mention). Repeat as needed per every script.
+### Procedure
+Description of the purpose of the script, what it is and what it does. Include important information about variables (brief mention). Repeat as needed per every script. Please ensure that you update your documentation every time you update the code.
 
 ### Template doc
 
